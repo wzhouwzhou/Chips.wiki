@@ -1,1 +1,3 @@
-Welcome to the Chips wiki!
+# Welcome to the Chips wiki!
+
+# More is coming soon!
