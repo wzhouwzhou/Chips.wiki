@@ -1,1 +1,0 @@
-[Website of Chips](https://chipsbot.me)
